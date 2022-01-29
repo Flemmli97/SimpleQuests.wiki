@@ -1,7 +1,7 @@
 Welcome to the SimpleQuests wiki!
 
 
-`
+`json 
 {
   "loot_table": "simplequests:token",
   "repeat_delay": 36000,
