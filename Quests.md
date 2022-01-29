@@ -1,32 +1,32 @@
-To define a quest create a json with the following content in a datapack under /data/<namespace>/simplequests:
+To define a quest create a json with the following content in a datapack under /data/\<namespace\>/simplequests:
 
 The id of a quest will be \<namespace\>/filename.
 
 ```json 
 {
-  "parent_id": "",
-  "loot_table": "simplequests:token",
-  "repeat_delay": 36000,
-  "repeat_daily": 1
-  "task": "Slay some nether mobs",
+  "parent_id": <id>,
+  "loot_table": <id>,
+  "repeat_delay": <>,
+  "repeat_daily": <>
+  "task": <name>,
   "entries": {
-    "unique_name": {
+    <unique_name>: {
       //entry
     }
   }
 }
 ```
 
-parent_id: id of a parent quest. parent quest need to be completed first before this one. optional  
-loot_table: id of a loot table to give the player upon completion  
-repeat_delay: a cooldown in ticks before the player can do this quest again. 0 = no cooldown, -1 = only completable once. optional. fallsback to 0  
-repeat_daily: max amount of quest of this type a player can do each real life day, 0 = infinite repeatable. optional. fallsback to 0
-task: a description/name/overview of the quest  
-entries: things the player need to do to complete the quest  
+`parent_id`: id of a parent quest. parent quest need to be completed first before this one. optional  
+`loot_table`: id of a loot table to give the player upon completion  
+`repeat_delay`: a cooldown in ticks before the player can do this quest again. 0 = no cooldown, -1 = only completable once. optional. fallsback to 0  
+`repeat_daily`: max amount of quest of this type a player can do each real life day, 0 = infinite repeatable. optional. fallsback to 0
+`task`: a description/name/overview of the quest  
+`entries`: things the player need to do to complete the quest  
 
-following entry-typs are supported
+Following entry-types are supported:
 
-ingredient in form:
+**ingredient** in form:
 ```json
 {
   "ingredient": {
@@ -36,7 +36,7 @@ ingredient in form:
   "id": "simplequests:ingredient"
 }
 ```
-kill-entry in form:
+**kill-entry** in form:
 ```json
 {
   "entity": <>,
@@ -44,14 +44,14 @@ kill-entry in form:
   "id": "simplequests:entity"
 }
 ```
-xp in form:
+**xp** in form:
 ```json
 {
   "amount": <>,
   "id": "simplequests:xp"
 }
 ```
-advancement in form:
+**advancement** in form:
 ```json
 {
   "advancement": <>,
