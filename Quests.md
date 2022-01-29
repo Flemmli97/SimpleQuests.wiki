@@ -7,7 +7,7 @@ The id of a quest will be \<namespace\>/filename.
   "parent_id": <id>,
   "loot_table": <id>,
   "repeat_delay": <>,
-  "repeat_daily": <>
+  "repeat_daily": <>,
   "task": <name>,
   "entries": {
     <unique_name>: {
