@@ -10,6 +10,9 @@ The id of a quest will be \<namespace\>/filename.
   "repeat_daily": 1
   "task": "Slay some nether mobs",
   "entries": {
+    "name": {
+      //entry
+    }
   }
 }
 ```
@@ -21,7 +24,40 @@ repeat_daily: max amount of quest of this type a player can do each real life da
 task: a description/name/overview of the quest  
 entries: things the player need to do to complete the quest  
 
+following entry-typs are supported
 
+ingredient in form:
+```json
+{
+  "ingredient": {
+    "item": <> //Like vanilla recipes etc.
+  },
+  "amount": <>,
+  "id": "simplequests:ingredient"
+}
+```
+kill-entry in form:
+```json
+{
+  "entity": <>,
+  "amount": <>,
+  "id": "simplequests:entity"
+}
+```
+xp in form:
+```json
+{
+  "amount": <>,
+  "id": "simplequests:xp"
+}
+```
+advancement in form:
+```json
+{
+  "advancement": <>,
+  "id": "simplequests:advancement"
+}
+```
 
 Example: 
 Player need to kill 12 zombies, 10 skeletons, 8 spiders and provide 8 xp levels to complete the quest.
