@@ -1,6 +1,6 @@
 To define a quest create a json with the following content in a datapack under /data/<namespace>/simplequests:
 
-The id of a quest will be <namespace>/filename.
+The id of a quest will be \<namespace\>/filename.
 
 ```json 
 {
@@ -14,12 +14,12 @@ The id of a quest will be <namespace>/filename.
 }
 ```
 
-parent_id: id of a parent quest. parent quest need to be completed first before this one. optional
-loot_table: id of a loot table to give the player upon completion
-repeat_delay: a cooldown in ticks before the player can do this quest again. 0 = no cooldown, -1 = only completable once. optional. fallsback to 0
+parent_id: id of a parent quest. parent quest need to be completed first before this one. optional  
+loot_table: id of a loot table to give the player upon completion  
+repeat_delay: a cooldown in ticks before the player can do this quest again. 0 = no cooldown, -1 = only completable once. optional. fallsback to 0  
 repeat_daily: max amount of quest of this type a player can do each real life day, 0 = infinite repeatable. optional. fallsback to 0
-task: a description/name/overview of the quest
-entries: things the player need to do to complete the quest
+task: a description/name/overview of the quest  
+entries: things the player need to do to complete the quest  
 
 
 
