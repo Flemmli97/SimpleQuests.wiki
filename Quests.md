@@ -10,7 +10,7 @@ The id of a quest will be \<namespace\>/filename.
   "repeat_daily": 1
   "task": "Slay some nether mobs",
   "entries": {
-    "name": {
+    "unique_name": {
       //entry
     }
   }
