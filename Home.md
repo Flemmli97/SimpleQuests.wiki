@@ -92,7 +92,7 @@ Example:
   }
 }
 ```
-Player need to kill 12 zombies, 10 skeletons and provide 8 rotten flesh and 8 xp levels to complete the quest.
-As completion reward the player gets the content of a jungle temple chest.
-This quest is redoable every 30 min (36000 ticks)
+Player need to kill 12 zombies, 10 skeletons and provide 8 rotten flesh and 8 xp levels to complete the quest.  
+As completion reward the player gets the content of a jungle temple chest.    
+This quest is redoable every 30 min (36000 ticks)  
 
