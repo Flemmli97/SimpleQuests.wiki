@@ -10,6 +10,7 @@ The id of a quest will be \<namespace\>/filename.
   "loot_table": <id>,
   "repeat_delay": <int>,
   "repeat_daily": <int>,
+  "sorting_id": <int>,
   "entries": {
     <unique_name>: {
       //entry
@@ -22,8 +23,9 @@ The id of a quest will be \<namespace\>/filename.
 `parent_id`: Id of a parent quest. parent quest need to be completed first before this one. optional  
 `redo_parent`: If true the player needs to redo the parent quest to do this quest again.  optional. default false
 `loot_table`: Id of a loot table to give the player upon completion  
-`repeat_delay`: Cooldown in ticks before the player can do this quest again. 0 = no cooldown, -1 = only completable once. optional. fallsback to 0  
-`repeat_daily`: Max amount of quest of this type a player can do each real life day, 0 = infinite repeatable. optional. fallsback to 0  
+`repeat_delay`: Cooldown in ticks before the player can do this quest again. 0 = no cooldown, -1 = only completable once. optional. default 0  
+`repeat_daily`: Max amount of quest of this type a player can do each real life day, 0 = infinite repeatable. optional. default 0  
+`sorting_id`: Quest will be sorted according to this. Quests with same sorting_id will be sorted according to their id. optional. default 0  
 `entries`: Things the player need to do to complete the quest. each entry should be given a unique name  
 
 Following entry-types are supported:
