@@ -37,7 +37,8 @@ Following entry-types are supported:
     "item": <> //Like vanilla recipes etc.
   },
   "amount": <>,
-  "id": "simplequests:ingredient"
+  "id": "simplequests:ingredient",
+  "description": <> //Optional. Useful for tag ingredient if the tag has a lot of items to shorten the default description.
 }
 ```
 **kill-entry** in form:
