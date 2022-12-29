@@ -36,7 +36,7 @@ representing week/day/hours/minutes/seconds and `<time>` a max 2 digit number. B
 <u>Following examples are **valid** times:</u>  
 "5w" -> 5 weeks  
 "5d:3h" -> 5 days, 3 hours  
-"5w:10m:1s" -> 5 weeks, 10 minutes, 1 seconds
+"5w:10m:1s" -> 5 weeks, 10 minutes, 1 seconds  
 <u>Following are **invalid**:</u>  
 "100m" -> max 2 digits  
 "10m:5h" -> minutes needs to be after hours  
