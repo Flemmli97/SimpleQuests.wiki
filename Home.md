@@ -34,12 +34,12 @@ e.g. `"parent_id": "quest_id"` or `"parent_id": ["quest_id","other_id"]` are bot
 You can also use the following time format: `"<time><indicator>:<time><indicator>..."` where `<indicator>` is one of `[w,d,h,m,s]`
 representing week/day/hours/minutes/seconds and `<time>` a max 2 digit number. But the "bigger" indicator needs to be first.
 Following examples are valid times:  
-`"5w"` -> 5 weeks  
-`"5d:3h"` -> 5 days, 3 hours  
-`"5w:10m:1s"` -> 5 weeks, 10 minutes, 1 seconds
+"5w" -> 5 weeks  
+"5d:3h" -> 5 days, 3 hours  
+"5w:10m:1s" -> 5 weeks, 10 minutes, 1 seconds
 Following are invalid:  
-`"100m"` -> max 2 digits  
-`"10m:5h"` -> minutes needs to be after hours  
+"100m" -> max 2 digits  
+"10m:5h" -> minutes needs to be after hours  
 `repeat_daily`: Max amount of quest of this type a player can do each real life day, 0 = infinite repeatable. optional. default 0  
 `sorting_id`: Quest will be sorted according to this. Quests with same sorting_id will be sorted according to their id. optional. default 0  
 `daily_quest`: If the quest is a daily quest. Daily quests will automatically be accepted and will reset again with a new real life day. 
