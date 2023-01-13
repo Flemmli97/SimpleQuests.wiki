@@ -1,6 +1,6 @@
 To define a quest create a json with the following content in a datapack under /data/\<namespace\>/simplequests:
 
-For an example datapack see [https://github.com/Flemmli97/SimpleQuests/tree/ExampleDataPack](https://github.com/Flemmli97/SimpleQuests/tree/ExampleDataPack)
+For an example datapack see [https://github.com/Flemmli97/SimpleQuests/tree/1.19/Example-Datapack](https://github.com/Flemmli97/SimpleQuests/tree/1.19/Example-Datapack)
 
 The id of a quest will be \<namespace\>/filename.
 
