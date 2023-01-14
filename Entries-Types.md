@@ -66,7 +66,7 @@ More specifig than the position type. Allows for checks of dimensions, structure
 ```json
 {
   "predicate": <>, //A location predicate
-  "description: <>, //A description of what the player must do
+  "description": <>, //A description of what the player must do
   "id": "simplequests:location"
 }
 ```
