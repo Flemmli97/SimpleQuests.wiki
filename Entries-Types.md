@@ -93,7 +93,7 @@ Triggered when the player interacts (right click) with the given entity while ho
   "amount": <int>, //Amount of times this has to be done. Doing it on the same entity will not work
   "use": true | false, //Set to true for using on a block (right click). Set to false for break the block
   "consume": true | false, //Optional. default false. If true item will be consumed. Note that if an item normally gets consumed already (e.g. name tags) this should be false or else it will consume 2 items. Also if you e.g. have it as "mine a block" the item used to mine it will get consumed
-  "description: <>, //A description of what the player must do
+  "description": <>, //A description of what the player must do
   "id": "simplequests:block_interact"
 }
 ```
