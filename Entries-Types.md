@@ -55,7 +55,7 @@ Player needs to go to the position
   "x": <int>, 
   "y": <int>, 
   "z": <int>, 
-  "minDist: <int>, //Min distance to the given position
+  "minDist": <int>, //Min distance to the given position
   "description": <>, //Optional
   "id": "simplequests:position"
 }
@@ -79,7 +79,7 @@ Triggered when the player interacts (right click) with the given entity while ho
   "predicate": <>, //An entity predicate
   "amount": <int>, //Amount of times this has to be done. Doing it on the same entity will not work
   "consume": true | false, //Optional. default false. If true item will be consumed. Note that if an item normally gets consumed already (e.g. name tags) this should be false or else it will consume 2 items
-  "description: <>, //A description of what the player must do
+  "description": <>, //A description of what the player must do
   "id": "simplequests:entity_interact"
 }
 ```
