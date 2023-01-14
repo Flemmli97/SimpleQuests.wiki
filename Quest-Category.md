@@ -4,7 +4,7 @@ To define a quest create a json with the following content in a datapack under /
 
 The id of a quest category will be <namespace>/filename.
 
-```
+```json
 {
   "name": <>, //Name of the category
   "description": <>, //A list of description for this category. optional
