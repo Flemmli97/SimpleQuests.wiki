@@ -7,7 +7,7 @@ The id of a quest will be \<namespace\>/filename.
 ```json 
 {
   "task": <name>, //required
-  "category" <category_id>, //optional
+  "category": <category_id>, //optional
   "parent_id": <id>,
   "redo_parent": true | false, //default false
   "need_unlock": true | false, //default false
