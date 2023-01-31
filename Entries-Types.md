@@ -98,6 +98,18 @@ Triggered when the player interacts (right click) with the given entity while ho
 }
 ```
 
+# **Crafting Type**:
+Triggered when the player crafts an item
+```json
+{
+  "item": <>, //Optional. An item predicate. If not specified matches every item (empty hand too)
+  "playerPredicate": <>, //An entity predicate. Note if you specify an entity type that's anything but a player this will always fail
+  "amount": <int>, //Amount of items needed to be crafted
+  "description": <>, //A description of what the player must do
+  "id": "simplequests:crafting"
+}
+```
+
 # Example: 
 
 ```json
