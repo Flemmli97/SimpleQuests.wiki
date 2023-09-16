@@ -1,4 +1,5 @@
-List of commands in form /simplequests <command>`. Each command has the permission node `simplequests.command.<command>`
+List of commands in form `/simplequests <command>`.  
+Each command has the permission node `simplequests.command.<command>`
 
 |Command | Description
 |----|:----|
