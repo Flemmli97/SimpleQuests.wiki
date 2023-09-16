@@ -43,7 +43,7 @@ Both quest types have the following structure
 e.g. `"parent_id": "quest_id"` or `"parent_id": ["quest_id","other_id"]` are both valid  
 `redo_parent`: If true the player needs to redo the parent quest to do this quest again  
 `need_unlock`: If true needs a command to be unlocked  
-`unlock_condition`: An entity predicate to test the player against and if false the player cannot accept the quest. See the Entries Type page for entity predicates  
+`unlock_condition`: An entity predicate (see https://github.com/Flemmli97/SimpleQuests/wiki/Entries-Types) to test the player against and if false the player cannot accept the quest. See the Entries Type page for entity predicates  
 `icon`: Specify an icon for the quest. If not specified defaults to paper. Either via a simple string or using following syntax. 
 ```
 {
