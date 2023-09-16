@@ -5,7 +5,7 @@ The quests are defined via datapacks.
 You can see an example of a quest datapack under https://github.com/Flemmli97/SimpleQuests/tree/1.19.4/Example-Datapack
 
 
-## Quests
+# Quests
 
 Quests are defined by putting a json file in the datapack directory under `/data/<namespace>/simplequests`.
 
@@ -15,7 +15,7 @@ As of 1.4.0 there are two types of quests:
 - Normal quests: A basic quest
 - Selection quests: A quest containing multiple quests inside which the player has to choose one from
 
-### Base
+## Base
 
 Both quest types have the following structure
 
@@ -67,7 +67,7 @@ representing week/day/hours/minutes/seconds and `<time>` a max 2 digit number. B
 `daily_quest`: If the quest is a daily quest. Daily quests will automatically be accepted and will reset again with a new real life day. 
 They can not be accepted via other means. default false  
 
-### Normal quests
+## Normal quests
 
 Additionally for normal quests there are the following possible fields:
 
@@ -92,7 +92,7 @@ Additionally for normal quests there are the following possible fields:
 Useful for e.g. having a sign running this command so the player needs to go there to complete the quest  
 `entries`: Things the player needs to do to complete the quest. Each entry should be given a unique name. For possible entries see https://github.com/Flemmli97/SimpleQuests/wiki/Entries-Types  
 
-### Selection quests
+## Selection quests
 
 For selection quests there are these additional fields:
 
