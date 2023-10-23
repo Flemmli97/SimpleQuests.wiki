@@ -2,8 +2,8 @@ Simple Quests is a minecraft mod that provides the ability to create server side
 
 The quests are defined via datapacks.
 
-You can see an example of a quest datapack under https://github.com/Flemmli97/SimpleQuests/tree/1.19.4/Example-Datapack
-
+You can see an example of a quest datapack under https://github.com/Flemmli97/SimpleQuests/tree/1.19.4/Example-Datapack  
+Or in any other version branch under `./Example-Datapack`
 
 # Quests
 
