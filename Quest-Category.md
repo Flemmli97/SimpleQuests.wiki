@@ -1,6 +1,6 @@
 Starting with 1.3.0+ you can define quest categories to group quests together.
 
-To define a quest create a json with the following content in a datapack under /data/<namespace>/simplequests_category:
+To define a quest create a json with the following content in a datapack under /data/\<namespace\>/simplequests_category:
 
 The id of a quest category will be <namespace>/filename.
 
