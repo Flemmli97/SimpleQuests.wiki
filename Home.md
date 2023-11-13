@@ -6,7 +6,7 @@ You can see an example of a quest datapack under https://github.com/Flemmli97/Si
 Or in any other version branch under `./Example-Datapack`
 
 You can also check out the datapack generator under [here](https://misode-github-jw7003zba-flemmli97s-projects.vercel.app/partners) that should make this whole process more easier.  
-Shout out to [misode](https://github.com/misode/misode.github.io) for providing the basis for it.
+Shout out to [misode](https://github.com/misode/misode.github.io) for providing the basis for it. (Do not report bugs with the generator about this mod to them)
 
 # Quests
 
