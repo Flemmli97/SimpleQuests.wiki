@@ -5,8 +5,9 @@ The quests are defined via datapacks.
 You can see an example of a quest datapack under https://github.com/Flemmli97/SimpleQuests/tree/1.19.4/Example-Datapack  
 Or in any other version branch under `./Example-Datapack`
 
-You can also check out the datapack generator under [here](https://simplequest-misode-github-io.vercel.app/partners) that should make this whole process more easier.  
-Shout out to [misode](https://github.com/misode/misode.github.io) for providing the basis for it. (Do not report bugs with the generator about this mod to them)
+It is recommended to use the datapack generator under https://flemmli97-misode-github-io.vercel.app/partners/  
+which makes the whole process trivial.  
+It is based on the generator from https://github.com/misode/misode.github.io. (Do not report bugs with the generator about this mod to them)
 
 # Quests
 
