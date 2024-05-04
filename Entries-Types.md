@@ -10,8 +10,8 @@ For `block predicates` select `Location Check`, define the block and copy the `b
 
 Each entry type has also a multi-variant which allows a quest to have multiple entries that will be resolved when the player accepts the quest.
 You can e.g. have an multi item entry with multiple tasks defined (`coal, iron ingot, gold ingot...`) and when the player accepts the quest those tasks will be resolved randomly to a single one (-> `iron ingot`) allowing more variety in quests.  
-For `NumberProviders` used in those entries see https://minecraft.fandom.com/wiki/Loot_table#Number_Providers (though misodes also is able to generate them: Select `Value Check` copy the `value` field)
-Additionally you can define a custom `NumberProvider` that will take into account the amount of completed quests to adjust the final amount.
+For `NumberProviders` used in those entries see https://minecraft.fandom.com/wiki/Loot_table#Number_Providers (though misodes also is able to generate them: Select `Value Check` copy the `value` field).  
+Additionally you can define a **custom** `NumberProvider` that will take into account the amount of completed quests to adjust the final amount.
 Example:
 ```json
 "amount": {
