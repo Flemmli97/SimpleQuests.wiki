@@ -6,6 +6,7 @@ The id of a quest will be `<namespace>/filename`.
 As of 1.4.0 there are two types of quests: 
 - Normal quests: A basic quest
 - Selection quests: A quest containing multiple quests inside which the player has to choose one from
+- Sequential quests: A quest containing multiple quests inside which the player has to complete in order
 
 ## Base
 
@@ -25,6 +26,7 @@ Both quest types have the following structure
   "repeat_daily": <int>, //optional
   "sorting_id": <int>, //optional
   "daily_quest": true | false, //default false
+  "visibility": "DEFAULT" | "ALWAYS" | "NEVER"
 }
 ```
 
@@ -92,6 +94,21 @@ For selection quests there are these additional fields:
 {
   "type": "simplequests:composite_quest", //required. Tells the parse that this is a selection quest
   "quests": [], //required
+}
+```
+
+`quests`: A list of quest ids this selection quest contains
+
+## Sequential quests
+
+For sequential quests there are these additional fields:
+
+```json 
+{
+  "type": "simplequests_api:sequential_quest", // Required. Tells the parse that this is a selection quest
+  "quests": [], // List of quests needed to be completed
+  "loot_table": <id>, // The id of the loottable to give on completion
+  "command": "", // Optional. A command to run on completion. Command is run as the player but with full permission
 }
 ```
 

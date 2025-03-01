@@ -9,8 +9,3 @@ It is recommended to use the datapack generator under https://flemmli97-misode-g
 which makes the whole process trivial.  
 It is based on the generator from https://github.com/misode/misode.github.io. 
 Report bugs with custom generators under https://github.com/Flemmli97/misode.github.io
-
-
-### Note
-
-\< 2.0.0 docs might be wrong
