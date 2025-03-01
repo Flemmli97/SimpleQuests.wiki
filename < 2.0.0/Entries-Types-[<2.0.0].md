@@ -192,7 +192,7 @@ Triggered when the player interacts (right click) with the given entity while ho
 ```
 
 # **Block Interaction Type**:
-Triggered when the player interacts (right click) with the given entity while holding a matching item
+Triggered when the player interacts (right click) with the given block while holding a matching item
 ```json
 {
   "item": <>, //Optional. An item predicate. If not specified matches every item (empty hand too)
