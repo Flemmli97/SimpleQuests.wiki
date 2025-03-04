@@ -149,7 +149,7 @@ Player needs to kill the given mobs
 
 ```json
 {
-  "id": "simplequests_api:entity",
+  "id": "simplequests_api:kill",
   "predicates": [], // List of EntityPredicate(OptDesc). One random will be selected
   "amount" <NumberProvider>,
   "description": <>,

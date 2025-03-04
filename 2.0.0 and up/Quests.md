@@ -79,7 +79,7 @@ Normal quest contain the actual tasks that the player needs to do.
   "loot_table": <id>, // The id of the loottable to give on completion
   "command": "", // Optional. A command to run on completion. Command is run as the player but with full permission
   "submission_trigger": "", // Optional. If specified quest can only be completed via the command /simplequests submit <submission_trigger> which requires op. 
-  "entries": { // The tasks of the quest. See the tasks section
+  "tasks": { // The tasks of the quest. See the tasks section
     "<unique_name>": {
       //entry
     },
