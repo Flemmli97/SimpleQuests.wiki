@@ -64,6 +64,7 @@ All quests types inherit the following schema
   "icon": <ItemStack>, // Default is paper. The icon for the quest
   "repeat_delay": <Time>, // Default 0. Delay before this quest can be repeated again. 0 = no cooldown, -1 = only completable once. 
   "repeat_daily": <int>, // Default 0. Max amount of quest of this type a player can do each real life day, 0 = infinite repeatable.
+  "max_repeat": <int>, // Default 0. Allows to limit the amount of times a quest can be repeated.
   "sorting_id": <int>, // Default 0. Quests are sorted in ascending order according to this in the gui. 
   "daily_quest": true | false, // Default false. Daily quests will automatically be accepted and will reset again with a new real life day. Cannot be accepted otherwise
 }
