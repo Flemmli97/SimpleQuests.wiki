@@ -22,7 +22,7 @@ Or the following format:
 ```json
 {
   "item": <item>,
-  "count": <count>, // Default 1
+  "Count": <count>, // Default 1
   "tag": <tag>, // 1.20 and below. NBT tag
   "components": <components>, // 1.21 and above. The items components
 }
