@@ -14,7 +14,18 @@ EntityPredicate -> `Entity property`
 
 ## NumberProvider
 
+See https://minecraft.wiki/w/Loot_table#Number_provider 
 
+Simplequests also adds an additional `NumberProvider` that will take into account the amount of completed quests to adjust the final amount.
+Format:
+```json
+{
+  "type": "simplequests_api:context_multiplier", // Required
+  "multiplier": <float>,
+  "max":  <float>,
+  "value": <NumberProvider> // Underlying NumberProvider used to generate the random number
+}
+```  
 
 ## Descriptive Value
 
