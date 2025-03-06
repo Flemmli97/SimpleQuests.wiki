@@ -25,31 +25,15 @@ A DescriptiveValue is a struct of following format
   "description": <> // A description of what this element represents
 }
 ```
-Sometimes a description is not required and in that case the mod tries to generate a default one. Only very simple values are able to be assigned a generated description.
+If your value is very simple the mod can generate a default one for you.
+Simple ones include all advancements, single item/block/entity predicates (or tags too).  
+Anything else REQUIRE a description (the game will yell at you in that case too)
 E.g. an ItemPredicate with nbt check will fail so a description is REQUIRED.
-For optional description you can simply use the value directly
-```json
-{
-  "some_field": <Optional Descriptive Value>
-}
--> either
-{
-  "some_field": <value>
-}
--> or
-{
-  "some_field": {
-    "value": <>,
-    "description": <>
-  }
-}
-```
 
 # Task types
 
 
-For simplicity sake from now on `value(Desc)` will indicate a DescriptiveValue of type `value`.  
-`value(OptDesc)` will indicate a optinoal DescriptiveValue of type `value`
+For simplicity sake from now on `value(Desc)` will indicate a DescriptiveValue of type `value`. 
 
 When choosing a quest the defined tasks will be resolved.  
 Resolving a task usually selects a random value from the defined task. E.g. you define multiple advancements and ONE will be chosen. 
@@ -66,7 +50,7 @@ A random advancement will be selected when this task gets resolved.
 ```json
 {
   "id": "simplequests_api:advancement",
-  "advancements": [], // List of advancements(OptDesc). One random will be selected
+  "advancements": [], // List of advancements(Desc). One random will be selected
   "reset": true | false, // A description of what this element represents
   "description": <>,
   "player_predicate": <EntityPredicate> // Optional. Required player condition for this task
@@ -81,8 +65,8 @@ Triggered when the player interacts (right click) with the given block while hol
 ```json
 {
   "id": "simplequests_api:advancement",
-  "block_predicates": [], // List of BlockPredicate(OptDesc). One random will be selected
-  "item_predicates": [], // Optional. List of ItemPredicate(OptDesc). One random will be selected
+  "block_predicates": [], // List of BlockPredicate(Desc). One random will be selected
+  "item_predicates": [], // Optional. List of ItemPredicate(Desc). One random will be selected
   "amount" <NumberProvider>,
   "consume": true | false, // If true the item gets used up
   "use": true | false, // If true requires right click instead of breaking the block
@@ -102,7 +86,7 @@ Triggered when the player crafts or fishes the given item respectively
 {
   "id": "simplequests_api:crafting", // If crafting
   "id": "simplequests_api:fishing", // If fishing
-  "item_predicates": [], // List of ItemPredicate(OptDesc). One random will be selected
+  "item_predicates": [], // List of ItemPredicate(Desc). One random will be selected
   "amount" <NumberProvider>,
   "description": <>,
   "player_predicate": <EntityPredicate> // Optional. Required player condition for this task
@@ -117,8 +101,8 @@ Triggered when the player interacts (right click) with the given entity while ho
 ```json
 {
   "id": "simplequests_api:entity_interact",
-  "entity_predicates": [], // List of EntityPredicate(OptDesc). One random will be selected
-  "item_predicates": [], // Optional. List of ItemPredicate(OptDesc). One random will be selected
+  "entity_predicates": [], // List of EntityPredicate(Desc). One random will be selected
+  "item_predicates": [], // Optional. List of ItemPredicate(Desc). One random will be selected
   "amount" <NumberProvider>,
   "consume": true | false, // If true the item gets used up
   "description": <>,
@@ -134,7 +118,7 @@ Player needs to submit the items via the submit command.
 ```json
 {
   "id": "simplequests_api:item",
-  "predicates": [], // List of ItemPredicate(OptDesc). One random will be selected
+  "predicates": [], // List of ItemPredicate(Desc). One random will be selected
   "amount" <NumberProvider>,
   "consume_items": true | false, // If true the items get used up
   "description": <>,
@@ -150,7 +134,7 @@ Player needs to kill the given mobs
 ```json
 {
   "id": "simplequests_api:kill",
-  "predicates": [], // List of EntityPredicate(OptDesc). One random will be selected
+  "predicates": [], // List of EntityPredicate(Desc). One random will be selected
   "amount" <NumberProvider>,
   "description": <>,
   "player_predicate": <EntityPredicate> // Optional. Required player condition for this task
