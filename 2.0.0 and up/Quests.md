@@ -8,7 +8,7 @@ The id of a quest will be `<namespace>/filename`.
 - Selection quests: A quest containing multiple quests inside which the player has to choose one from
 - Sequential quests: A list of quests that need to be finished in order
 
-You can use this generator to ease the creation of it: [TODO]
+You can use this generator to ease the creation of it: [generator](https://flemmli97.github.io/misode.github.io/simplequests/quest/)
 
 Translatables can accept a translation key and allow for translation via a lang file. Or you can hardcode the value.
 
@@ -22,7 +22,8 @@ Or the following format:
 ```json
 {
   "item": <item>,
-  "Count": <count>, // Default 1
+  "Count": <count>, // Default 1. 1.20 and below.
+  "count": <count>, // Default 1. 1.21 and above
   "tag": <tag>, // 1.20 and below. NBT tag
   "components": <components>, // 1.21 and above. The items components
 }

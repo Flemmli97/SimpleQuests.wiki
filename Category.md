@@ -5,7 +5,7 @@ To define a quest create a json with the following content in a datapack under `
 
 The id of a quest category will be `<namespace>/filename`.
 
-You can use this generator to ease the creation of it: [TODO]
+You can use this generator to ease the creation of it: [generator](https://flemmli97.github.io/misode.github.io/simplequests/quest-category/)
 
 A quest category follows following schema:
 ```json
